@@ -1,0 +1,10 @@
+.git
+app/.git
+app/node_modules
+app/vendor
+app/storage/*.key
+app/storage/logs/*.log
+app/storage/framework/cache/*
+app/storage/framework/sessions/*
+app/storage/framework/views/*
+app/.phpunit.result.cache
