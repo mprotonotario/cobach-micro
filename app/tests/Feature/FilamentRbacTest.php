@@ -19,6 +19,14 @@ class FilamentRbacTest extends TestCase
     {
         $this->assertSame(\Filament\Enums\ThemeMode::Dark, \Filament\Facades\Filament::getPanel('admin')->getDefaultThemeMode());
         $this->get('/admin/login')->assertOk();
+
+        $httpsResponse = $this->withHeaders([
+            'X-Forwarded-Proto' => 'https',
+            'X-Forwarded-Host' => 'rioverde-cobach.redaysoft.com',
+        ])->get('/admin/login');
+
+        $httpsResponse->assertOk();
+        $httpsResponse->assertSee('https://rioverde-cobach.redaysoft.com/css/filament/filament/app.css', false);
     }
 
     public function test_seeder_creates_superuser_and_administrador_roles_and_users(): void
