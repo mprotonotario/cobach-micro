@@ -65,15 +65,42 @@
             color: #1f2937;
             border: 1px solid #e5e7eb;
         }
+        .dark .cb-badge {
+            background: #27272a;
+            color: #e4e4e7;
+            border-color: #3f3f46;
+        }
         .cb-badge-ok {
             background: #dcfce7;
             color: #166534;
             border-color: #86efac;
         }
+        .dark .cb-badge-ok {
+            background: rgba(22, 101, 52, 0.35);
+            color: #86efac;
+            border-color: rgba(34, 197, 94, 0.4);
+        }
         .cb-badge-warn {
             background: #fee2e2;
             color: #991b1b;
             border-color: #fca5a5;
+        }
+        .dark .cb-badge-warn {
+            background: rgba(153, 27, 27, 0.38);
+            color: #fca5a5;
+            border-color: rgba(239, 68, 68, 0.45);
+        }
+        .cb-muted {
+            color: #6b7280;
+        }
+        .dark .cb-muted {
+            color: #a1a1aa;
+        }
+        .cb-section-title {
+            color: #111827;
+        }
+        .dark .cb-section-title {
+            color: #f4f4f5;
         }
         .cb-tabs {
             display: flex;
@@ -107,12 +134,22 @@
         .cb-tab:hover {
             background: #f3f4f6;
         }
-        .cb-tab-active {
+        .dark .cb-tab {
+            background: #27272a;
+            border-color: #3f3f46;
+            color: #e4e4e7;
+        }
+        .dark .cb-tab:hover {
+            background: #3f3f46;
+        }
+        .cb-tab-active,
+        .dark .cb-tab-active {
             background: #d97706;
             border-color: #b45309;
             color: #ffffff;
         }
-        .cb-tab-active:hover {
+        .cb-tab-active:hover,
+        .dark .cb-tab-active:hover {
             background: #b45309;
         }
         .cb-scroll-x {
@@ -120,6 +157,9 @@
             overflow-x: auto;
             border: 1px solid #9ca3af;
             border-radius: 0.5rem;
+        }
+        .dark .cb-scroll-x {
+            border-color: #3f3f46;
         }
         .cb-matrix-table {
             width: 100%;
@@ -134,6 +174,10 @@
             padding: 0.4rem 0.35rem;
             vertical-align: middle;
         }
+        .dark .cb-matrix-table th,
+        .dark .cb-matrix-table td {
+            border-color: #3f3f46;
+        }
         .cb-matrix-table th.cb-day-th {
             background: #e5e7eb;
             color: #111827;
@@ -141,11 +185,19 @@
             font-size: 0.78rem;
             letter-spacing: 0.04em;
         }
+        .dark .cb-matrix-table th.cb-day-th {
+            background: #27272a;
+            color: #f4f4f5;
+        }
         .cb-matrix-table th.cb-group-th {
             background: #f3f4f6;
             color: #1f2937;
             font-weight: 700;
             min-width: 74px;
+        }
+        .dark .cb-matrix-table th.cb-group-th {
+            background: #1f2937;
+            color: #e4e4e7;
         }
         .cb-matrix-table .cb-sticky-col {
             position: sticky;
@@ -157,6 +209,11 @@
             min-width: 82px;
             white-space: nowrap;
             box-shadow: 2px 0 4px rgba(0, 0, 0, 0.06);
+        }
+        .dark .cb-matrix-table .cb-sticky-col {
+            background: #18181b;
+            color: #f4f4f5;
+            box-shadow: 2px 0 4px rgba(0, 0, 0, 0.35);
         }
         .cb-cell-btn {
             cursor: pointer;
@@ -173,6 +230,14 @@
         .cb-cell-empty:hover {
             background: #fef3c7;
             color: #b45309;
+        }
+        .dark .cb-cell-empty {
+            background: #18181b;
+            color: #a1a1aa;
+        }
+        .dark .cb-cell-empty:hover {
+            background: rgba(217, 119, 6, 0.22);
+            color: #fcd34d;
         }
         .cb-global-cell {
             font-weight: 800;
@@ -231,6 +296,9 @@
             font-weight: 600;
             margin-top: 0.1rem;
         }
+        .dark .cb-grade-groups {
+            color: #a1a1aa;
+        }
         .cb-grade-list {
             display: flex;
             flex-direction: column;
@@ -260,6 +328,9 @@
         .cb-load-item.is-mismatch {
             background: #fef2f2;
         }
+        .dark .cb-load-item.is-mismatch {
+            background: rgba(127, 29, 29, 0.28);
+        }
         .cb-load-top {
             display: flex;
             justify-content: space-between;
@@ -284,10 +355,16 @@
             border: 1px solid rgba(0, 0, 0, 0.25);
             flex-shrink: 0;
         }
+        .dark .cb-load-swatch {
+            border-color: rgba(255, 255, 255, 0.35);
+        }
         .cb-load-name {
             font-size: 0.72rem;
             color: #6b7280;
             font-weight: 500;
+        }
+        .dark .cb-load-name {
+            color: #d4d4d8;
         }
         .cb-load-teacher {
             font-size: 0.72rem;
@@ -313,10 +390,20 @@
             color: #166534;
             border-color: #86efac;
         }
+        .dark .cb-hours-pill.is-ok {
+            background: rgba(22, 101, 52, 0.35);
+            color: #86efac;
+            border-color: rgba(34, 197, 94, 0.4);
+        }
         .cb-hours-pill.is-warn {
             background: #fee2e2;
             color: #991b1b;
             border-color: #fca5a5;
+        }
+        .dark .cb-hours-pill.is-warn {
+            background: rgba(153, 27, 27, 0.38);
+            color: #fca5a5;
+            border-color: rgba(239, 68, 68, 0.45);
         }
         .cb-progress-track {
             width: 100%;
@@ -325,23 +412,69 @@
             border-radius: 9999px;
             overflow: hidden;
         }
+        .dark .cb-progress-track {
+            background: #3f3f46;
+        }
         .cb-progress-fill {
             height: 100%;
             border-radius: 9999px;
             transition: width 0.25s ease;
         }
-        /* FullCalendar ajustes visuales */
+        /* FullCalendar ajustes visuales (claro y oscuro) */
         .cb-fc-container {
             min-height: 540px;
         }
+        .fc {
+            --fc-border-color: #e5e7eb;
+            --fc-page-bg-color: #ffffff;
+            --fc-neutral-bg-color: #f8fafc;
+            --fc-neutral-text-color: #334155;
+            --fc-today-bg-color: transparent;
+        }
+        .dark .fc {
+            --fc-border-color: #3f3f46;
+            --fc-page-bg-color: #18181b;
+            --fc-neutral-bg-color: #27272a;
+            --fc-neutral-text-color: #e4e4e7;
+            --fc-today-bg-color: transparent;
+        }
         .fc .fc-timegrid-slot {
             height: 3.4rem;
+        }
+        .fc .fc-col-header-cell,
+        .fc .fc-timegrid-axis {
+            background-color: #f8fafc;
+        }
+        .dark .fc .fc-col-header,
+        .dark .fc .fc-col-header-cell,
+        .dark .fc .fc-timegrid-axis,
+        .dark .fc .fc-scrollgrid-section-header > th,
+        .dark .fc .fc-scrollgrid-section-header > td,
+        .dark .fc .fc-scrollgrid-section-sticky > *,
+        .dark .fc .fc-scrollgrid-sync-inner,
+        .dark .fc thead,
+        .dark .fc thead th,
+        .dark .fc thead td {
+            background-color: #27272a !important;
         }
         .fc .fc-col-header-cell-cushion {
             font-weight: 800;
             text-transform: uppercase;
             font-size: 0.8rem;
             padding: 0.5rem 0;
+            color: #0f172a;
+        }
+        .dark .fc .fc-col-header-cell-cushion,
+        .dark .fc .fc-timegrid-slot-label-cushion,
+        .dark .fc .fc-timegrid-axis-cushion {
+            color: #f4f4f5 !important;
+        }
+        .dark .fc .fc-timegrid-slot-minor,
+        .dark .fc .fc-timegrid-slot-lane {
+            background-color: #18181b;
+        }
+        .dark .fc .fc-timegrid-slot-lane:hover {
+            background-color: rgba(255, 255, 255, 0.03);
         }
         .fc-event {
             cursor: pointer;
@@ -399,6 +532,23 @@
             color: #374151;
             border-color: #d1d5db;
         }
+        .dark .cb-btn-ghost {
+            background: #27272a;
+            color: #e4e4e7;
+            border-color: #3f3f46;
+        }
+        .dark .cb-btn-ghost:hover {
+            background: #3f3f46;
+        }
+        .cb-modal-box {
+            border: 1px solid #e5e7eb;
+            border-radius: 0.5rem;
+            padding: 0.85rem;
+        }
+        .dark .cb-modal-box {
+            border-color: #3f3f46;
+            background: rgba(39, 39, 42, 0.45);
+        }
         .cb-alert-err {
             display: flex;
             gap: 0.75rem;
@@ -413,6 +563,11 @@
             margin-bottom: 1rem;
             box-shadow: 0 4px 12px rgba(217, 119, 6, 0.14);
             animation: cbSlideIn 0.25s ease-out;
+        }
+        .dark .cb-alert-err {
+            background: linear-gradient(135deg, rgba(120, 53, 15, 0.5) 0%, rgba(146, 64, 14, 0.4) 100%);
+            border-color: #d97706;
+            color: #fef3c7;
         }
         .cb-push-container {
             position: fixed;
@@ -438,6 +593,19 @@
             box-shadow: 0 18px 30px -8px rgba(0, 0, 0, 0.25);
             color: #1f2937;
             animation: cbSlideIn 0.25s ease-out;
+        }
+        .dark .cb-push-toast {
+            background: #18181b;
+            color: #f4f4f5;
+            border-color: #d97706;
+        }
+        .cb-push-toast-msg {
+            font-size: 0.78rem;
+            line-height: 1.35;
+            color: #4b5563;
+        }
+        .dark .cb-push-toast-msg {
+            color: #d4d4d8;
         }
         .cb-push-toast.is-danger {
             border-color: #ef4444;
@@ -500,7 +668,7 @@
 
         @if (empty($this->matrixData))
             <div class="cb-card" style="text-align: center; padding: 2rem;">
-                <p style="font-size: 0.9rem; color: #4b5563;">
+                <p class="cb-muted" style="font-size: 0.9rem;">
                     No hay un periodo escolar seleccionado todavía. Crea o activa un periodo en <strong>Periodos y Carga</strong>.
                 </p>
             </div>
@@ -542,7 +710,7 @@
                         </button>
                     </div>
 
-                    <span style="font-size: 0.75rem; color: #6b7280;">
+                    <span class="cb-muted" style="font-size: 0.75rem;">
                         @if ($viewMode === 'calendar')
                             Arrastra y suelta bloques (en vista por grupo) o haz clic para editar con validación anti-empalme.
                         @else
@@ -770,10 +938,10 @@
             <div class="cb-card">
                 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
                     <div>
-                        <h3 style="font-size: 0.92rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; margin: 0;">
+                        <h3 class="cb-section-title" style="font-size: 0.92rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; margin: 0;">
                             Control de Carga por Asignatura, Grado y Docente
                         </h3>
-                        <p style="font-size: 0.75rem; color: #6b7280; margin: 0.15rem 0 0 0;">
+                        <p class="cb-muted" style="font-size: 0.75rem; margin: 0.15rem 0 0 0;">
                             Resumen de horas asignadas frente a las requeridas en cada grado del periodo {{ $matrix['period']->name }}.
                         </p>
                     </div>
@@ -783,7 +951,7 @@
                 </div>
 
                 @if (empty($matrix['summaryByGrade']))
-                    <p style="font-size: 0.8rem; color: #6b7280;">No hay asignaturas cargadas en este periodo.</p>
+                    <p class="cb-muted" style="font-size: 0.8rem;">No hay asignaturas cargadas en este periodo.</p>
                 @else
                     <div class="cb-summary-grid">
                         @foreach ($matrix['summaryByGrade'] as $gradeData)
@@ -852,8 +1020,8 @@
             <div class="cb-modal">
                 <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
                     <div>
-                        <h3 style="font-size: 1rem; font-weight: 800; margin: 0;">Editar Celda del Horario</h3>
-                        <p style="font-size: 0.8rem; color: #6b7280; margin-top: 0.25rem;">
+                        <h3 class="cb-section-title" style="font-size: 1rem; font-weight: 800; margin: 0;">Editar Celda del Horario</h3>
+                        <p class="cb-muted" style="font-size: 0.8rem; margin-top: 0.25rem;">
                             Grupo <strong>{{ $this->editGroup->name }}</strong> —
                             {{ \App\Models\ScheduleSlot::DAYS[$editDay] ?? '' }} ({{ $editTimeBlock }})
                         </p>
@@ -874,7 +1042,7 @@
                 @endif
 
                 <div style="display: flex; flex-direction: column; gap: 1rem;">
-                    <div style="border: 1px solid #e5e7eb; border-radius: 0.5rem; padding: 0.85rem;">
+                    <div class="cb-modal-box">
                         <label for="edit-assignment" class="cb-label">1. Asignar o cambiar materia en este bloque</label>
                         <select id="edit-assignment" wire:model="editAssignmentId" class="cb-select">
                             <option value="">-- Dejar bloque libre --</option>
@@ -898,7 +1066,7 @@
                     </div>
 
                     @if ($editAssignmentId)
-                        <div style="border: 1px solid #e5e7eb; border-radius: 0.5rem; padding: 0.85rem;">
+                        <div class="cb-modal-box">
                             <label for="swap-target" class="cb-label">2. Mover o intercambiar con otro bloque de {{ $this->editGroup->name }}</label>
                             <select id="swap-target" wire:model="swapTarget" class="cb-select">
                                 <option value="">Selecciona celda destino...</option>
@@ -1109,9 +1277,7 @@
                     h.textContent = title;
 
                     const p = document.createElement('div');
-                    p.style.fontSize = '0.78rem';
-                    p.style.lineHeight = '1.35';
-                    p.style.color = '#4b5563';
+                    p.className = 'cb-push-toast-msg';
                     p.textContent = message;
 
                     const closeBtn = document.createElement('button');
@@ -1120,7 +1286,7 @@
                     closeBtn.style.background = 'transparent';
                     closeBtn.style.border = 'none';
                     closeBtn.style.cursor = 'pointer';
-                    closeBtn.style.color = '#6b7280';
+                    closeBtn.style.color = '#9ca3af';
                     closeBtn.style.fontWeight = '700';
                     closeBtn.onclick = () => toast.remove();
 

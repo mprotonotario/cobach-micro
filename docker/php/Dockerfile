@@ -1,4 +1,4 @@
-FROM php:8.4-fpm-alpine
+FROM php:8.4-fpm-alpine AS builder
 
 ARG UID=1000
 ARG GID=1000
@@ -45,7 +45,16 @@ RUN sed -i 's/\r$//' /usr/local/bin/entrypoint.sh && chmod +x /usr/local/bin/ent
 
 WORKDIR /var/www/html
 
-EXPOSE 9000
+# Imagen final limpia para exponer únicamente el puerto 9005 (sin 9000 heredado de la imagen base)
+FROM scratch
+COPY --from=builder / /
+
+ENV PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin \
+    PHP_INI_DIR=/usr/local/etc/php
+
+WORKDIR /var/www/html
+STOPSIGNAL SIGQUIT
+EXPOSE 9005
 
 ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]
 CMD ["php-fpm", "-R"]

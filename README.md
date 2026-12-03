@@ -30,7 +30,7 @@ Proyecto Laravel 13 + Filament 5 + MySQL 8 + Nginx dockerizado, con autenticaci√
 
 4. Abrir en el navegador:
 
-   - Panel administrativo: `http://localhost:8080/admin/login`
+   - Panel administrativo: `http://localhost:8082/admin/login`
 
 ## Credenciales iniciales (Seeder)
 
