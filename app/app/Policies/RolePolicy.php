@@ -14,12 +14,12 @@ class RolePolicy
     
     public function viewAny(AuthUser $authUser): bool
     {
-        return $authUser->can('ViewAny:Role');
+        return method_exists($authUser, 'hasRole') && $authUser->hasRole('superuser') && $authUser->can('ViewAny:Role');
     }
 
     public function view(AuthUser $authUser, Role $role): bool
     {
-        return $authUser->can('View:Role');
+        return method_exists($authUser, 'hasRole') && $authUser->hasRole('superuser') && $authUser->can('View:Role');
     }
 
     public function create(AuthUser $authUser): bool

@@ -14,6 +14,7 @@ class UserForm
         return $schema
             ->components([
                 Section::make('Información del Usuario')
+                    ->columnSpanFull()
                     ->columns(2)
                     ->schema([
                         TextInput::make('name')
@@ -47,6 +48,7 @@ class UserForm
                     ]),
 
                 Section::make('Roles y Permisos')
+                    ->columnSpanFull()
                     ->columns(2)
                     ->schema([
                         Select::make('roles')

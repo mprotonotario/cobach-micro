@@ -14,6 +14,7 @@ class PermissionForm
         return $schema
             ->components([
                 Section::make('Detalles del Permiso')
+                    ->columnSpanFull()
                     ->columns(2)
                     ->schema([
                         TextInput::make('name')

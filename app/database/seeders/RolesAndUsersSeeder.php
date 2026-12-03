@@ -38,13 +38,14 @@ class RolesAndUsersSeeder extends Seeder
         $superuserRole->syncPermissions($allPermissions);
 
         $adminPermissions = Permission::query()
-            ->where('name', 'like', '%:User')
-            ->orWhereIn('name', [
-                'ViewAny:Role',
-                'View:Role',
-                'ViewAny:Permission',
-                'View:Permission',
-            ])
+            ->where(function ($query): void {
+                $query->where('name', 'like', '%:Teacher')
+                    ->orWhere('name', 'like', '%:Subject')
+                    ->orWhere('name', 'like', '%:Group')
+                    ->orWhere('name', 'like', '%:Period')
+                    ->orWhere('name', 'like', '%:PeriodSubjectAssignment')
+                    ->orWhere('name', 'View:GeneralSchedulePage');
+            })
             ->get();
 
         $adminRole->syncPermissions($adminPermissions);
